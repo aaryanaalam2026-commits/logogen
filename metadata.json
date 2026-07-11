@@ -1,0 +1,6 @@
+{
+  "name": "LogoForge AI",
+  "description": "Create stunning business logos using AI with one click.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
